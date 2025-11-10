@@ -1,0 +1,49 @@
+To Kill a Mockingbird, Harper Lee, 1960, $20.17
+1984, George Orwell, 1949, $29.31
+Pride and Prejudice, Jane Austen, 1813, $27.73
+The Great Gatsby, F. Scott Fitzgerald, 1925, $43.16
+Moby-Dick, Herman Melville, 1851, $38.72
+War and Peace, Leo Tolstoy, 1869, $18.38
+The Catcher in the Rye, J.D. Salinger, 1951, $43.27
+The Hobbit, J.R.R. Tolkien, 1937, $18.65
+Fahrenheit 451, Ray Bradbury, 1953, $42.38
+Jane Eyre, Charlotte Brontë, 1847, $18.38
+Brave New World, Aldous Huxley, 1932, $40.0
+The Lord of the Rings, J.R.R. Tolkien, 1954, $29.99
+Animal Farm, George Orwell, 1945, $43.27
+Wuthering Heights, Emily Brontë, 1847, $12.76
+The Odyssey, Homer, -800, $11.15
+Crime and Punishment, Fyodor Dostoevsky, 1866, $11.11
+The Brothers Karamazov, Fyodor Dostoevsky, 1880, $41.62
+Les Misérables, Victor Hugo, 1862, $35.79
+The Divine Comedy, Dante Alighieri, 1320, $21.55
+The Iliad, Homer, -750, $14.07
+Don Quixote, Miguel de Cervantes, 1605, $26.22
+The Picture of Dorian Gray, Oscar Wilde, 1890, $21.76
+Dracula, Bram Stoker, 1897, $29.51
+Frankenstein, Mary Shelley, 1818, $18.91
+The Count of Monte Cristo, Alexandre Dumas, 1844, $49.06
+A Tale of Two Cities, Charles Dickens, 1859, $33.19
+Great Expectations, Charles Dickens, 1861, $34.9
+The Grapes of Wrath, John Steinbeck, 1939, $25.12
+Of Mice and Men, John Steinbeck, 1937, $41.81
+The Old Man and the Sea, Ernest Hemingway, 1952, $17.28
+The Sun Also Rises, Ernest Hemingway, 1926, $13.35
+Lolita, Vladimir Nabokov, 1955, $49.71
+Catch-22, Joseph Heller, 1961, $16.92
+Slaughterhouse-Five, Kurt Vonnegut, 1969, $34.07
+Beloved, Toni Morrison, 1987, $18.58
+The Road, Cormac McCarthy, 2006, $26.84
+Life of Pi, Yann Martel, 2001, $43.91
+The Kite Runner, Khaled Hosseini, 2003, $10.78
+A Thousand Splendid Suns, Khaled Hosseini, 2007, $42.66
+The Book Thief, Markus Zusak, 2005, $28.91
+The Fault in Our Stars, John Green, 2012, $24.55
+Gone Girl, Gillian Flynn, 2012, $36.3
+The Girl on the Train, Paula Hawkins, 2015, $27.7
+The Da Vinci Code, Dan Brown, 2003, $13.24
+Angels & Demons, Dan Brown, 2000, $47.38
+Digital Fortress, Dan Brown, 1998, $12.04
+Deception Point, Dan Brown, 2001, $29.11
+Inferno, Dan Brown, 2013, $45.79
+Origin, Dan Brown, 2017, $34.4
